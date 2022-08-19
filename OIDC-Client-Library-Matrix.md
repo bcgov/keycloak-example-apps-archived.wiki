@@ -1,5 +1,3 @@
-# OIDC Client Library Matrix
-
 ## Background
 
 Evaluation of existing OIDC client libraries to select which example apps we should create for our client teams.
