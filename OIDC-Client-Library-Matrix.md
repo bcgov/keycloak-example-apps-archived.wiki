@@ -1,21 +1,16 @@
-# Evaluate Existing React Component Libraries
+# OIDC Client Library Matrix
 
 ## Background
 
-Evaluation of existing libraries to see if there is a useful way to extend them to fit our goals. We are evaluating based on the following criteria:
+Evaluation of existing OIDC client libraries to select which example apps we should create for our client teams.
 
-- **Progressive enhancement**: All components support a usable fallback when javascript and css are disabled.
-- **Meets core components list**
-- **Minimal css compiled**
+We are evaluating on the following criteria:
+
+- **Being Maintained?**: All components support a usable fallback when javascript and css are disabled.
+- **Feature set contains what's required**
+- **Popularity**
 - **Open source**
-- **Supports react**
-- **Theme Supported**: Suports a theme that can be applied to all components
-- **Themeable (Fully customizable css)**: Theme allows for custom css for all properties. The value of this is to meet the goal of having core components that are accessible and progressively enhance, which can then be themed to meet any design needs.
-- **Tree shaking**
-- **Well-maintained**
-- **In use by large companies**
-- **Accessibility**
-- **Typescript**
+- **Support for PKCE**
 
 ## Findings
 
