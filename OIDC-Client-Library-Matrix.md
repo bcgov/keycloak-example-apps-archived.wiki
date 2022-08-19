@@ -25,6 +25,13 @@ We are evaluating on the following criteria:
 | [oidc-client](https://www.npmjs.com/package/oidc-client)                            |     &#10004;           |    &#10004;              | 180502 DL/Week             | &#10004;    | &#10004;                |&#10004;                |                | 
 | [openid-client](https://www.npmjs.com/package/openid-client)                            |     &#10004;           |    &#10004;              | 940475 DL/Week             | &#10004;    | &#10004;                |               |     For Node.js only.           | 
 
+### TypeScript
+
+| Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
+| ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
+| [oidc-client-ts](https://authts.github.io/oidc-client-ts/)     |  &#10004;              |   &#10004;                | 1889 DL/Week             | &#10004;    | &#10004;                | &#10004;                |                | 
+| [sso-express](https://www.npmjs.com/package/@bcgov-cas/sso-express)     |      &#10004;            |      &#10004;              |     127 DL/Week                 | &#10004;    | &#10004; | &#10004;                |                 | 
+
 [1]: Dependency on [stylable](https://stylable.io/) requires additional configuration with some common nextjs setups.
 
 [2]: Reakit has no opinion on styling, and could allow fully custom css, but we would have to add it (Not out of the box).
