@@ -35,11 +35,8 @@ We are evaluating on the following criteria:
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
-| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | 1889 DL/Week             | &#10004;    | &#10004;                | &#10004;                |                | 
+| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | 1889 DL/Week             | &#10004;    | &#10004;                |                 |                | 
 
-[1]: Dependency on [stylable](https://stylable.io/) requires additional configuration with some common nextjs setups.
-
-[2]: Reakit has no opinion on styling, and could allow fully custom css, but we would have to add it (Not out of the box).
 
 ### Notes
 
