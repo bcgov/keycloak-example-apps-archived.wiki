@@ -41,7 +41,7 @@ We are evaluating on the following criteria:
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
-| [JWTConnect-Python-OidcRP](https://github.com/IdentityPython/JWTConnect-Python-OidcRP)     |  &#10004;              |   &#10004;                | 400 DL/Week             |     | &#10004;                |                 |                | 
+| [JWTConnect-Python-OidcRP](https://github.com/IdentityPython/JWTConnect-Python-OidcRP)     |  &#10004;              |   &#10004;                | 400 DL/Week             |     | &#10004;                |       &#10004;           |         &#10004;         | 
 
 ### Notes
 
