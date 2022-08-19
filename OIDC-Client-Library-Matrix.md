@@ -35,7 +35,7 @@ We are evaluating on the following criteria:
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
-| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | N/A             |     | &#10004;                |     N/A            |                | 
+| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | N/A             |     | &#10004;                |                |                | 
 
 ### Python
 
@@ -48,6 +48,12 @@ We are evaluating on the following criteria:
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
 | [Spring Security](https://www.baeldung.com/spring-security-openid-connect)     |  &#10004;              |   &#10004;                | N/A             |  &#10004;     | N/A                |                 |                 | 
+
+### AngularJS
+
+| Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
+| ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
+| [angular-auth-oidc-client](https://github.com/damienbod/angular-auth-oidc-client)     |  &#10004;              |   &#10004;                | 28000 DL/week             |  &#10004;     | &#10004;                |    &#10004;              |                 | 
 
 ### Notes
 
