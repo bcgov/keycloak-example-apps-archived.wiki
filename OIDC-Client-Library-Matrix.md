@@ -30,7 +30,12 @@ We are evaluating on the following criteria:
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
 | [oidc-client-ts](https://authts.github.io/oidc-client-ts/)     |  &#10004;              |   &#10004;                | 1889 DL/Week             | &#10004;    | &#10004;                | &#10004;                |                | 
-| [sso-express](https://www.npmjs.com/package/@bcgov-cas/sso-express)     |      &#10004;            |      &#10004;              |     127 DL/Week                 | &#10004;    | &#10004; | &#10004;                |                 | 
+
+### C#/.net
+
+| Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
+| ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
+| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | 1889 DL/Week             | &#10004;    | &#10004;                | &#10004;                |                | 
 
 [1]: Dependency on [stylable](https://stylable.io/) requires additional configuration with some common nextjs setups.
 
