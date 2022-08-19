@@ -6,12 +6,12 @@ Evaluation of existing OIDC client libraries to select which example apps we sho
 
 We are evaluating on the following criteria:
 
-- **Being maintained?**
-- **Meets feature set**
-- **Popularity**
-- **Open source**
-- **Support for PKCE**
-- **Works for SPAs**
+- **Being maintained?** - Is the library being currently maintained? Recent commits/publish?
+- **Meets feature set** - Does the library allow teams to perform auth flows? Will it allow for custom KC params? (kc_idp_hint)
+- **Popularity** - How popular is it?
+- **Open source** - Is it Open Source?
+- **Support for PKCE** - Does it support PKCE?
+- **Works for SPAs** - Does the library work for single page applications?
 - **Comments**
 
 ## Findings
