@@ -24,6 +24,7 @@ We are evaluating on the following criteria:
 | [sso-express](https://www.npmjs.com/package/@bcgov-cas/sso-express)     |      &#10004;            |      &#10004;              |     127 DL/Week                 | &#10004;    | &#10004; | &#10004;                |                 | 
 | [oidc-client](https://www.npmjs.com/package/oidc-client)                            |     &#10004;           |    &#10004;              | 180502 DL/Week             | &#10004;    | &#10004;                |&#10004;                |                | 
 | [openid-client](https://www.npmjs.com/package/openid-client)                            |     &#10004;           |    &#10004;              | 940475 DL/Week             | &#10004;    | &#10004;                |               |     For Node.js only.           | 
+| [keycloak-js](https://www.npmjs.com/package/keycloak-js)                            |     &#10004;           |    &#10004;              | 222218 DL/Week             | &#10004;    | &#10004;                |       &#10004;         |     Keycloak supported in their documentation.           | 
 
 ### TypeScript
 
