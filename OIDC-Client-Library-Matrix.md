@@ -58,8 +58,4 @@ We are evaluating on the following criteria:
 
 ### Notes
 
-- [Belle](https://github.com/nikgraf/belle) was briefly considered, but dropped after seeing it's lack of maintenance
-
-## Decision
-
-The critrion of fully themeable css will make it challenging to extend an existing library. While useful design, testing and accessibility practices can be re-used, we have chosen to incorporate what we can into our library as opposed to extending an existing library.
+- Libraries being considered which were not maintained are not included in this list.
