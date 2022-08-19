@@ -50,7 +50,7 @@ We are evaluating on the following criteria:
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
-| [Spring Security](https://www.baeldung.com/spring-security-openid-connect)     |  &#10004;              |   &#10004;                | N/A             |  &#10004;     | N/A                |                 |                 | 
+| [Spring Security](https://www.baeldung.com/spring-security-openid-connect)     |  &#10004;              |   &#10004;                | N/A (Very popular)             |  &#10004;     | N/A                |                 |                 | 
 
 ### AngularJS
 
