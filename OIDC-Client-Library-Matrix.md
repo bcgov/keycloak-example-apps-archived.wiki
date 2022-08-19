@@ -16,7 +16,7 @@ We are evaluating on the following criteria:
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | 
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- |
-| [passport-keycloak-bearer](https://www.npmjs.com/package/passport-keycloak-bearer)     |                         |                            | &#10004;             | &#10004;    | &#10004;                | 
+| [passport-keycloak-bearer](https://www.npmjs.com/package/passport-keycloak-bearer)     |  &#10004;              |   &#10004;                | &#10004;             | &#10004;    | &#10004;                | 
 | [sso-express](https://www.npmjs.com/package/@bcgov-cas/sso-express)     |                         |                            |                      | &#10004;    | &#10004; <sup>[1]</sup> | 
 | [oidc-client](https://www.npmjs.com/package/oidc-client)                            |                         |                            | &#10004;             | &#10004;    | &#10004;                |
 
