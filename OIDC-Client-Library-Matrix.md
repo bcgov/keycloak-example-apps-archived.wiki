@@ -12,7 +12,7 @@ We are evaluating on the following criteria:
 - **Open source** - Is it Open Source?
 - **Support for PKCE** - Does it support PKCE?
 - **Works for SPAs** - Does the library work for single page applications?
-- **Comments**
+- **Comments** - Relevant comments
 
 ## Findings
 
