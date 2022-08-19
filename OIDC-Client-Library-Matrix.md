@@ -6,24 +6,24 @@ Evaluation of existing OIDC client libraries to select which example apps we sho
 
 We are evaluating on the following criteria:
 
-- **Being Maintained?**
-- **Feature set contains what's required**
+- **Being maintained?**
+- **Meets feature set**
 - **Popularity**
 - **Open source**
 - **Support for PKCE**
 
 ## Findings
 
-| Library                                                 | Progressive Enhancement | Meets core components list | Minimal css compiled | Open source | Supports react          | Theme Supported | Themeable (Fully customizable css) | Tree shaking | Well-maintained | In use by large companies | Accessibility | Typescript |
-| ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | --------------- | ---------------------------------- | ------------ | --------------- | ------------------------- | ------------- | ---------- |
-| [Canvas-kit](https://workday.github.io/canvas-kit/)     |                         |                            | &#10004;             | &#10004;    | &#10004;                | &#10004;        |                                    | &#10004;     | &#10004;        | &#10004;                  | &#10004;      | &#10004;   |
-| [Wix-style-react](https://www.wix-style-react.com/)     |                         |                            |                      | &#10004;    | &#10004; <sup>[1]</sup> |                 |                                    | &#10004;     | &#10004;        |                           |               | &#10004;   |
-| [Reaviz](https://reaviz.io/)                            |                         |                            | &#10004;             | &#10004;    | &#10004;                |                 |                                    | &#10004;     | &#10004;        |                           |               | &#10004;   |
-| [Reakit](https://reakit.io/docs/styling/)               |                         |                            | &#10004;             | &#10004;    | &#10004;                |                 | &#10004;<sup>[2]</sup>             | &#10004;     | &#10004;        |                           | &#10004;      | &#10004;   |
-| [Grommet](https://storybook.grommet.io/)                |                         |                            | &#10004;             | &#10004;    | &#10004;                | &#10004;        |                                    | &#10004;     | &#10004;        | &#10004;                  |               | &#10004;   |
-| [Elementalui](https://github.com/elementalui/elemental) |                         |                            |                      | &#10004;    | &#10004;                |                 |                                    | &#10004;     |                 |                           |               |
-| [Rebass](https://rebassjs.org/theming)                  |                         |                            | &#10004;             | &#10004;    | &#10004;                | &#10004;        |                                    |              | &#10004;        |                           |               |
-| [Rsuitejs](https://rsuitejs.com/)                       |                         |                            |                      | &#10004;    | &#10004;                | &#10004;        |                                    | &#10004;     | &#10004;        |                           |               | &#10004;   |
+| Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | 
+| ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- |
+| [Canvas-kit](https://workday.github.io/canvas-kit/)     |                         |                            | &#10004;             | &#10004;    | &#10004;                | 
+| [Wix-style-react](https://www.wix-style-react.com/)     |                         |                            |                      | &#10004;    | &#10004; <sup>[1]</sup> | 
+| [Reaviz](https://reaviz.io/)                            |                         |                            | &#10004;             | &#10004;    | &#10004;                |
+| [Reakit](https://reakit.io/docs/styling/)               |                         |                            | &#10004;             | &#10004;    | &#10004;                |  
+| [Grommet](https://storybook.grommet.io/)                |                         |                            | &#10004;             | &#10004;    | &#10004;                |
+| [Elementalui](https://github.com/elementalui/elemental) |                         |                            |                      | &#10004;    | &#10004;                | 
+| [Rebass](https://rebassjs.org/theming)                  |                         |                            | &#10004;             | &#10004;    | &#10004;                | 
+| [Rsuitejs](https://rsuitejs.com/)                       |                         |                            |                      | &#10004;    | &#10004;                | 
 
 [1]: Dependency on [stylable](https://stylable.io/) requires additional configuration with some common nextjs setups.
 
