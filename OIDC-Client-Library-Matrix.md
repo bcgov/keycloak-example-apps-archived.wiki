@@ -35,13 +35,19 @@ We are evaluating on the following criteria:
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
-| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | N/A             |     | &#10004;                |                 |                | 
+| [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient)     |  &#10004;              |   &#10004;                | N/A             |     | &#10004;                |     N/A            |                | 
 
 ### Python
 
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
-| [JWTConnect-Python-OidcRP](https://github.com/IdentityPython/JWTConnect-Python-OidcRP)     |  &#10004;              |   &#10004;                | 400 DL/Week             |     | &#10004;                |       &#10004;           |         &#10004;         | 
+| [JWTConnect-Python-OidcRP](https://github.com/IdentityPython/JWTConnect-Python-OidcRP)     |  &#10004;              |   &#10004;                | 400 DL/Week             |  &#10004;     | &#10004;                |       &#10004;           |                 | 
+
+### Java
+
+| Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
+| ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
+| [Spring Security](https://www.baeldung.com/spring-security-openid-connect)     |  &#10004;              |   &#10004;                | N/A             |  &#10004;     | N/A                |                 |                 | 
 
 ### Notes
 
