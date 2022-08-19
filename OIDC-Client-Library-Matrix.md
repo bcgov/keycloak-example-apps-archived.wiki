@@ -6,7 +6,7 @@ Evaluation of existing OIDC client libraries to select which example apps we sho
 
 We are evaluating on the following criteria:
 
-- **Being Maintained?**: All components support a usable fallback when javascript and css are disabled.
+- **Being Maintained?**
 - **Feature set contains what's required**
 - **Popularity**
 - **Open source**
