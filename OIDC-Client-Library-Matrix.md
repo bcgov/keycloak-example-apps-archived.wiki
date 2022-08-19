@@ -31,6 +31,7 @@ We are evaluating on the following criteria:
 | Library                                                 | Being Maintained? | Meets feature set | Popularity | Open source | Support for PKCE | Works for SPAs | Comments|
 | ------------------------------------------------------- | ----------------------- | -------------------------- | -------------------- | ----------- | ----------------------- | ----------------------- | ----------------------- |
 | [oidc-client-ts](https://authts.github.io/oidc-client-ts/)     |  &#10004;              |   &#10004;                | 1889 DL/Week             | &#10004;    | &#10004;                | &#10004;                |                | 
+| [keycloak-js](https://www.npmjs.com/package/keycloak-js)                            |     &#10004;           |    &#10004;              | 222218 DL/Week             | &#10004;    | &#10004;                |       &#10004;         |     Keycloak supported in their documentation. Works for TypeScript.           | 
 
 ### C#/.Net
 
